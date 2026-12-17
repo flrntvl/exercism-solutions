@@ -59,7 +59,16 @@ exercism submit                                       # submit the solution
 
 ## Environment
 
-- **Go**: solutions target the Go version set in each exercise's `go.mod` (currently 1.27), are formatted with `gofmt` and use only the standard library.
+- **Go**: solutions target the Go version set in each exercise's `go.mod` (currently 1.27) and use only the standard library.
+
+### Formatting
+
+Every Go file must be formatted with [`gofmt`](https://pkg.go.dev/cmd/gofmt) before being committed. From the repository root:
+
+```sh
+gofmt -l go    # check: lists unformatted files, must print nothing
+gofmt -w go    # fix: formats every unformatted file in place
+```
 
 ## Commit conventions
 
